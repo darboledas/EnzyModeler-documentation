@@ -1,0 +1,19 @@
+EnzyModeler 2026 — ejemplos del manual 2.0.0.215
+Datos sintéticos, exclusivamente para practicar. CSV con coma como separador
+de columnas y punto decimal. No modificar los archivos originales.
+
+01_michaelis_menten.csv | Capítulo 6.2 | 12 observaciones
+S [mM], v [µmol/(L·min)]. Ajuste sin ponderación.
+Valores generadores: Vmax=120, Km=2 mM, con perturbación pequeña.
+
+02_inhibicion_competitiva.csv | Capítulo 6.3 | 28 observaciones
+S e I [mM], v [µmol/(L·min)]. Modelo competitivo.
+Valores generadores: Vmax=100, Km=2 mM, Ki=1 mM, con perturbación pequeña.
+
+03_mecanismo.csv | Capítulos 12–13 | 3 observaciones
+time [s], value (P) [mM], sd [mM].
+Generado según P(t)=1−exp(−0,35 t), SD sintética=0,02 mM.
+Comparar y estimar con el mecanismo descrito en el capítulo 11.
+
+No constituye evidencia de exactitud de un análisis real ni un certificado.
+Copia editorial, pendiente de autorización expresa para su publicación.

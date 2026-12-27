@@ -1,0 +1,35 @@
+public_id,area_es,area_en,executed,passed,failures,errors,skipped,expected_failures,unexpected_successes,duplicate_ids_declared
+S01,Análisis de IC50,IC50 analysis,32,32,0,0,0,0,0,0
+S02,Ajuste de mecanismos,Mechanism fitting,36,36,0,0,0,0,0,0
+S03,Unión lenta,Slow binding,17,17,0,0,0,0,0,0
+S04,Ajuste global de inhibición,Global inhibition fitting,25,25,0,0,0,0,0,0
+S05,Unión fuerte,Tight binding,16,16,0,0,0,0,0,0
+S06,Integración de mecanismos,Mechanism integration,57,57,0,0,0,0,0,0
+S07,Exactitud de mecanismos,Mechanism accuracy,47,47,0,0,0,0,0,0
+S08,Observables de mecanismos,Mechanism observables,80,80,0,0,0,0,0,0
+S09,Conservación,Conservation,41,41,0,0,0,0,0,0
+S10,Monitorización de conservación,Conservation monitoring,52,52,0,0,0,0,0,0
+S11,Comparación de mecanismos,Mechanism comparison,26,26,0,0,0,0,0,0
+S12,Jacobianos de mecanismos,Mechanism Jacobians,51,51,0,0,0,0,0,0
+S13,Ecuaciones diferenciales de mecanismos,Mechanism differential equations,41,41,0,0,0,0,0,0
+S14,Sistemas rígidos,Stiff systems,51,51,0,0,0,0,0,0
+S15,Validación de mecanismos,Mechanism validation,39,39,0,0,0,0,0,0
+S16,Serialización de mecanismos,Mechanism serialisation,54,54,0,0,0,0,0,0
+S17,Mecanismos de reacción,Reaction mechanisms,42,42,0,0,0,0,0,0
+S18,Estequiometría,Stoichiometry,32,32,0,0,0,0,0,0
+S19,Ley de acción de masas,Mass action,43,43,0,0,0,0,0,0
+S20,Regresión de acción de masas,Mass-action regression,26,26,0,0,0,0,0,0
+S21,Mecanismos: recorrido integral,Mechanism end-to-end workflow,40,40,0,0,0,0,0,0
+S22,Ajuste de mecanismos de referencia,Reference mechanism fitting,32,32,0,0,0,0,0,0
+S23,Editor de mecanismos,Mechanism editor,28,28,0,0,0,0,0,0
+S24,Experimentos en mecanismos,Mechanism experiments,28,28,0,0,0,0,0,0
+S25,Entorno de trabajo de mecanismos,Mechanism workbench,24,24,0,0,0,0,0,0
+S26,Regresión de unión lenta I,Slow-binding regression I,12,12,0,0,0,0,0,0
+S27,Regresión de unión lenta II,Slow-binding regression II,8,8,0,0,0,0,0,0
+S28,Ajuste de curvas de progreso,Progress-curve fitting,15,15,0,0,0,0,0,0
+S29,Ciencia de curvas de progreso,Progress-curve science,10,10,0,0,0,0,0,0
+S30,Inhibición irreversible,Irreversible inhibition,20,20,0,0,0,0,0,0
+S31,Referencias de pH,pH references,24,24,0,0,0,0,0,0
+S32,Validación comparativa,Comparative validation,24,24,0,0,0,0,0,0
+S33,Inhibición clásica,Classical inhibition,4,4,0,0,0,0,0,0
+S34,Regresión de precisión,Precision regression,11,11,0,0,0,0,0,0
